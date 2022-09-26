@@ -1,5 +1,3 @@
-Welcome to the MaxineWebsite wiki!
-
 This project is an e-commerce website for an apparel retailer, Maxine.
 Maxine, is a Malaysian apparel retailer based in Kuala Lumpur. The company specializes in women’s fast fashion, and products including clothing and accessories. 
 
