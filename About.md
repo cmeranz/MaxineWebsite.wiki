@@ -5,5 +5,5 @@ Maxine, is a Malaysian apparel retailer based in Kuala Lumpur. The company speci
 
 This website has three types of users, the visitors, customers and also the admin.
 
-Project report/URS document path:
+Project report/URS document:
 [Report.docx](https://github.com/cmeranz/MaxineWebsite/files/9642522/Report.docx)
